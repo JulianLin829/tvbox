@@ -1,0 +1,13 @@
+{
+  "notice": "这是你的 TVBox 自用配置。请把 sites 替换成你自己的站点；示例直播只用于验证。",
+  "sites": [],
+  "lives": [
+    {
+      "name": "测试直播（公开测试流）",
+      "type": 0,
+      "url": "./live/live.txt",
+      "playerType": 1
+    }
+  ],
+  "parses": []
+}

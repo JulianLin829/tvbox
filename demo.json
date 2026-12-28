@@ -1,0 +1,23 @@
+{
+  "notice": "演示线路：用于验证 QuickJS 爬虫和播放链路，视频均来自公开开放素材。",
+  "sites": [
+    {
+      "key": "demo_public_domain",
+      "name": "演示：公有领域影片",
+      "type": 3,
+      "api": "./spider/demo.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "测试直播（公开测试流）",
+      "type": 0,
+      "url": "./live/live.txt",
+      "playerType": 1
+    }
+  ],
+  "parses": []
+}

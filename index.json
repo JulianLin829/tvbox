@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "name": "自用线路",
+      "url": "https://raw.githubusercontent.com/JulianLin829/tvbox/main/tvbox.json"
+    },
+    {
+      "name": "演示线路（需影视TV/QuickJS）",
+      "url": "https://raw.githubusercontent.com/JulianLin829/tvbox/main/demo.json"
+    }
+  ]
+}

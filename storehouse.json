@@ -1,0 +1,12 @@
+{
+  "storeHouse": [
+    {
+      "sourceName": "自用线路",
+      "sourceUrl": "https://raw.githubusercontent.com/JulianLin829/tvbox/main/tvbox.json"
+    },
+    {
+      "sourceName": "演示线路（需影视TV/QuickJS）",
+      "sourceUrl": "https://raw.githubusercontent.com/JulianLin829/tvbox/main/demo.json"
+    }
+  ]
+}
