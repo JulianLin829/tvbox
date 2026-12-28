@@ -1,14 +1,18 @@
 # 我的 TVBox 源仓库
 
-这是一个可以直接用的 TVBox 配置仓库模板：把文件推到 GitHub，拿到 raw 链接，填进 TVBox 就行。
+这是一个可以直接用的 TVBox 配置仓库模板：把文件推到 GitHub，拿到配置链接，填进 TVBox 就行。
 
 > 当前仓库：<https://github.com/JulianLin829/tvbox>
 >
-> 单仓地址：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/tvbox.json`  
+> 推荐用 jsDelivr 地址（raw 在当前网络有时会超时）：  
+> 单仓：`https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/tvbox.json`  
+> 影视TV 多仓：`https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/index.json`  
+> 影视仓多仓：`https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/storehouse.json`
+>
+> raw 备用：  
+> 单仓：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/tvbox.json`  
 > 影视TV 多仓：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/index.json`  
 > 影视仓多仓：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/storehouse.json`
->
-> 备用 CDN：把 `https://raw.githubusercontent.com/JulianLin829/tvbox/main/` 换成 `https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/`。
 
 - 单仓：`tvbox.json`
 - 多仓入口：`index.json`（FongMi / 影视TV）和 `storehouse.json`（影视仓）
@@ -98,6 +102,8 @@ git push
 
 > 如果仓库名不是 `tvbox`，把命令里的 `--repo tvbox` 和远程地址一起改掉。
 
+> 当前这个仓库已经生成好，直接看第 4 步即可。
+
 ### 第 4 步：填进 TVBox
 
 先确认客户端：
@@ -106,32 +112,26 @@ git push
 设置里找到「配置地址 / 点播配置」，填：
 
 ```
-https://raw.githubusercontent.com/你的用户名/tvbox/main/tvbox.json
+https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/tvbox.json
 ```
 
 **影视TV（FongMi）多仓**  
 设置里填「配置地址 / 仓库地址」：
 
 ```
-https://raw.githubusercontent.com/你的用户名/tvbox/main/index.json
+https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/index.json
 ```
 
 **影视仓多仓**  
 如果客户端里有「多仓 / 仓库」入口，填：
 
 ```
-https://raw.githubusercontent.com/你的用户名/tvbox/main/storehouse.json
+https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/storehouse.json
 ```
 
 填完保存，重新加载配置或重新打开 App。`tvbox.json` 的 `sites` 现在是空的，所以首页暂时没有点播内容；直播会有两个公开测试流。
 
-如果 GitHub raw 在你那里很慢或者打不开，换成 jsDelivr：
-
-```
-https://cdn.jsdelivr.net/gh/你的用户名/tvbox@main/tvbox.json
-```
-
-或者开启 GitHub Pages：仓库 **Settings → Pages → Deploy from a branch → main / (root)**，几秒后就能用：
+如果 jsDelivr 打不开，把地址里的 `cdn.jsdelivr.net/gh/JulianLin829/tvbox@main` 换成 `raw.githubusercontent.com/JulianLin829/tvbox/main`。也可以开启 GitHub Pages：仓库 **Settings → Pages → Deploy from a branch → main / (root)**，几秒后就能用：
 
 ```
 https://你的用户名.github.io/tvbox/tvbox.json
