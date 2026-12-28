@@ -2,6 +2,14 @@
 
 这是一个可以直接用的 TVBox 配置仓库模板：把文件推到 GitHub，拿到 raw 链接，填进 TVBox 就行。
 
+> 当前仓库：<https://github.com/JulianLin829/tvbox>
+>
+> 单仓地址：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/tvbox.json`  
+> 影视TV 多仓：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/index.json`  
+> 影视仓多仓：`https://raw.githubusercontent.com/JulianLin829/tvbox/main/storehouse.json`
+>
+> 备用 CDN：把 `https://raw.githubusercontent.com/JulianLin829/tvbox/main/` 换成 `https://cdn.jsdelivr.net/gh/JulianLin829/tvbox@main/`。
+
 - 单仓：`tvbox.json`
 - 多仓入口：`index.json`（FongMi / 影视TV）和 `storehouse.json`（影视仓）
 - 直播源：`live/live.txt`
